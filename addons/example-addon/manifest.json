@@ -1,0 +1,8 @@
+{
+  "id": "org.ksunexus.example",
+  "name": "Example Dashboard Card",
+  "version": "0.1.0",
+  "engine_api": "0.1",
+  "description": "A harmless example add-on manifest for the early declarative API.",
+  "permissions": ["device.read", "ui.extension"]
+}

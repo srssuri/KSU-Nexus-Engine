@@ -1,0 +1,6 @@
+id=ksu_nexus_engine
+name=KSU Nexus Engine (Passive Scaffold)
+version=0.1.0
+versionCode=1
+author=KSU Nexus Engine contributors
+description=Passive module scaffold. No tuning or system modifications are applied.
